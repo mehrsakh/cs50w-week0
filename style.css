@@ -1,0 +1,132 @@
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #fff;
+}
+
+.header, .headeradvanced {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 25px;
+  background-color: #f8f9fa;
+}
+
+.header a, .headeradvanced a {
+  text-decoration: none;
+  color: #202124;
+  margin-left: 15px;
+  font-size: 14px;
+}
+
+.header a:hover, .headeradvanced a:hover {
+  text-decoration: underline;
+}
+
+.headeradvanced img {
+  height: 35px;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 80vh;
+}
+
+.search-form input[type="text"] {
+  width: 400px;
+  padding: 10px 15px;
+  border: 1px solid #dfe1e5;
+  border-radius: 24px;
+  font-size: 16px;
+  outline: none;
+}
+
+.search-form input[type="text"]:focus {
+  box-shadow: 0 0 5px rgba(0,0,0,0.2);
+}
+
+.buttons {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.buttons input[type="submit"] {
+  background-color: #f8f9fa;
+  border: 1px solid #dadce0;
+  border-radius: 4px;
+  padding: 8px 16px;
+  margin: 0 5px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.buttons input[type="submit"]:hover {
+  border-color: #c6c6c6;
+  box-shadow: 0 1px 1px rgba(0,0,0,0.1);
+}
+
+.appbar {
+  margin: 20px;
+}
+
+.appbar label {
+  font-size: 20px;
+  color: #d93025;
+}
+
+.separator {
+  border-bottom: 1px solid #dadce0;
+  margin-bottom: 20px;
+}
+
+.advanced-search {
+  margin: 40px;
+}
+
+.advanced-search form {
+  max-width: 900px;
+}
+
+.advanced-search label {
+  display: inline-block;
+  width: 200px;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.advanced-search input[type="text"] {
+  width: 50%;
+  padding: 6px;
+  border: 1px solid #dfe1e5;
+  border-radius: 4px;
+  margin-top: 5px;
+}
+
+.advanced-search .clarification {
+  font-size: 12px;
+  color: #555;
+  margin: 5px 0 15px 205px;
+}
+
+.right-align {
+  text-align: right;
+  margin-top: 10px;
+}
+
+.blue-button {
+  background-color: #1a73e8;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 8px 16px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.blue-button:hover {
+  background-color: #185abc;
+}
